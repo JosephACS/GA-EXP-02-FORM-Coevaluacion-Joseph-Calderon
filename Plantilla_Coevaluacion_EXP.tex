@@ -1,0 +1,121 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish]{babel}
+\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{amsmath}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\newcommand{\dimension}[4]{\subsection*{#1. #2 (#3 puntos) --- Nivel: #4}}
+\newcommand{\apunte}[1]{«#1»\par}
+\newcommand{\pendiente}[1]{\textit{[Pendiente: #1]}\par}
+
+\begin{document}
+\begin{center}
+  {\Large\bfseries Informe de coevaluación de exposiciones}\\[5pt]
+  Aplicaciones Distribuidas (ISR-701) \textbar{} GA-EXP-02-FORM\\
+  SPA 2026--2027\\[5pt]
+  Calderón Saltos Joseph Alexander\\
+  Equipo del evaluador: [Completar]
+\end{center}
+
+\section{Equipo GGHL --- T7 Computación paralela con Apache Spark}
+\textbf{Fecha:} 26/11/2026 \quad \textbf{Inicio:} [hh:mm] \quad \textbf{Fin:} [hh:mm]\\
+\textbf{Tiempo asignado:} [min] \quad \textbf{Duración observada:} [min]
+
+\dimension{D1}{Cumplimiento de la guía}{10}{[0--4]}
+\apunte{para la practica uso el entorno de visual studio, enseño como instalar py y sparks , como se crea una instancia de spark yal final comoo mide le tiempo de procesamiento y mostro los resultados.}
+\pendiente{Completa la evidencia de comparación y recomendación a partir de tu hoja.}
+
+\dimension{D2}{Fundamentación conceptual}{20}{[0--4]}
+\apunte{Giraldo dijo que la Arquitectura de trabajo es mediante un driver que cordina}
+\apunte{Lombeida dijo sobre tolerancia a fallso y tipos de fallos donde un nodo se esta comunicando en un esquema de nodos y falla debe haber un plan B,Tambine hablo sobre los tipos de fallos, nodos, comunicación, procesos etc.}
+\apunte{también sobre la detecccion heartbeats, timeouts, watchdogs y recuperación como replicación reasignación checkpoint y reinició dio un ejemplo practico donde explica que un flujo como la comunicación paralela puede generar una tolerancia a fallos.}
+
+\dimension{D3}{Desarrollo técnico}{15}{[0--4]}
+\apunte{py -3.15 prueba\_spark.py fue el comando que utilizo para ejecutar la pratica, luego abrió Nixon:4040/Jobs/ que es una interfz que da spark por defecto. Donde se podrá ver la linea de eventos y ver procesos generados de manera simultanea.}
+\pendiente{Agrega el resultado medido y el caso de fallo si quedaron anotados.}
+
+\dimension{D4}{Análisis y recomendación}{20}{[0--4]}
+\apunte{Roger dijo sobre un ejemplo practico de la organización el esquema CAP basado en su PFC para demostrar hizo una simulación dentro de Python donde dos servicios hacen una reserva general también hablo sobre el modelo PACELC}
+\apunte{en PostgreSQL existen dos enfoques solo primario y primario mas réplica.}
+\pendiente{Ubica en tu hoja la recomendación, las razones y las limitaciones que alcanzaste a anotar.}
+
+\dimension{D5}{Comunicación}{25}{[0--4]}
+\pendiente{Revisa tiempo, participación, legibilidad y pregunta con su respuesta.}
+
+\dimension{D6}{Fuentes}{10}{[0--4]}
+\pendiente{Anota las fuentes o créditos que observaste en las diapositivas.}
+
+\subsection*{Nota sugerida}
+\[
+  \frac{10D_1+20D_2+15D_3+20D_4+25D_5+10D_6}{4}\times 0{,}1
+\]
+\textbf{Sustitución y resultado:} [Completar la cuenta con los seis niveles y la nota sobre 10.]
+
+\textbf{Fortaleza:} [Escribe una fortaleza concreta que observaste.]
+
+\textbf{Mejora:} [Escribe un cambio específico que el equipo pueda aplicar.]
+
+\textbf{Hoja de campo:} \path{hojas_campo/GGHL.jpg}
+
+\clearpage
+
+\section{Equipo LMRT --- RPC, gRPC y Java RMI [confirmar tema oficial]}
+\textbf{Fecha:} 26/11/2026 \quad \textbf{Inicio:} [hh:mm] \quad \textbf{Fin:} [hh:mm]\\
+\textbf{Tiempo asignado:} [min] \quad \textbf{Duración observada:} [min]
+
+\dimension{D1}{Cumplimiento de la guía}{10}{[0--4]}
+\apunte{tiene un ejercicio sobre su pfc donde consiste en una consulta al docente su sistema gestiona solicitudes de refuerzo entre estudiantes y docentes y la propuesta futura es separar la consulta luego hablo sobre el fallo hipottetico  y lección para el proyeto}
+\pendiente{Completa la evidencia de comparación y recomendación a partir de tu hoja.}
+
+\dimension{D2}{Fundamentación conceptual}{20}{[0--4]}
+\apunte{Toaquiza dijo sobre RPC donde explica contrato compartido y serialización}
+\apunte{también al gRPC donde sa un cntrato y dos extremos, el cual el servicio se define una sola vez en un archivo .py}
+\apunte{Reinoso hablo sobre invocar un objeto de otra JVM (Java RMI)}
+\apunte{donde el cliente llama a un método como si fuera loca pero es remoto y para continuar hizo un ejemplo de conversor Celsiusa Fahrenheit donde tiene el conversorremoto que usa extends Remote luego va al servidor donde tiene implements es decir implementado el conversorRemoto donde se ejeucra el JVM del servidor y también tiene un cliente.java donde el hará usode ese servicio de conversor}
+\pendiente{Verifica en tu hoja la extensión que mencionó Toaquiza y distingue lo que se dijo de lo que mostró Mera.}
+
+\dimension{D3}{Desarrollo técnico}{15}{[0--4]}
+\apunte{Mera dijo sobre gRPC un contraro y dos extremos lo mismo que la compañera belinda pero para su proyecto,}
+\apunte{hizo un ejemplo sobre una conslta de turno por placa donde un vehiculo consulta con s placa si tiene un turno y como máximo de deadline es de 3 segundo el servicio que mostro fue turnos.proto donde tiene un serice turnosservice  que usa consultaturno y autorizacióninspeccion inicio el ServidorTurnos y esta escuchando en el puerto 50051}
+\apunte{ahora inicio ClienteTurno y hizo la consulta donde el resultado fue que esta confirmado el turno y con otra consulta de otra placa sale estado pendiente\_pago}
+\apunte{alfinal apago el servidor y inicio clienteturnos donde al hacerl a consulta el servicio al estar apagado dice que no esta disponible}
+\pendiente{Agrega los criterios de comparación que alcanzaste a observar.}
+
+\dimension{D4}{Análisis y recomendación}{20}{[0--4]}
+\apunte{y quiere llevar la idea aRTV que es su proyecto, donde la propuesta es llevar la autorización de inicio a gRPC unario: contrato .prto tipado}
+\apunte{enseño las decisiones al distribuir en su proyecto lo supuesto comunciacion transparencias CAP y PACELC}
+\apunte{Luego dio la propuesta sobre su proyecto SSDC sistema de selección de docente, donde tene una arquitetcutra propuest, es conectar el backend de forma remota lookup y hacer verificación remotas.}
+\apunte{tambien muestra las decsiones al distribuir el SSDC supuesto comunicación, transparencias, CAP y PACELC,}
+\apunte{también muestra fallo hipotetico  lección para el SSDC donde el escenario es el servicio remoto se reinicia entre generar y validar el código y su causa raíz es que el código solo vive en memoria, y su respuesta es pedir código nuevo mediante nuevo lookup}
+\apunte{y la lección de esto es unir los dos mapas en uno con expiración, sin RMI. prueba pendiente que quedo es esperar mas de 1 minutos y validarlo}
+\apunte{su conclusión es univer y comparar que es mejor el RMI o REDIS}
+\pendiente{Comprueba si anotaste las razones, los criterios y las limitaciones de cada recomendación.}
+
+\dimension{D5}{Comunicación}{25}{[0--4]}
+\apunte{Su exposición individual no se escucha hablo muy bajo y muy rápido no explica bien lo que quiere decir.}
+\pendiente{Esta nota corresponde a Toaquiza. Completa tiempo, participación, legibilidad y pregunta con su respuesta según lo observado.}
+
+\dimension{D6}{Fuentes}{10}{[0--4]}
+\pendiente{Anota las fuentes o créditos que observaste en las diapositivas.}
+
+\subsection*{Nota sugerida}
+\[
+  \frac{10D_1+20D_2+15D_3+20D_4+25D_5+10D_6}{4}\times 0{,}1
+\]
+\textbf{Sustitución y resultado:} [Completar la cuenta con los seis niveles y la nota sobre 10.]
+
+\textbf{Fortaleza:} [Escribe una fortaleza concreta que observaste.]
+
+\textbf{Mejora:} [Escribe un cambio específico que el equipo pueda aplicar.]
+
+\textbf{Hoja de campo:} \path{hojas_campo/LMRT.jpg}
+
+\section*{Declaración de uso de inteligencia artificial}
+[Completa según el encuadre de la asignatura. Los pasajes entre comillas conservan tus apuntes.]
+
+\end{document}
+
