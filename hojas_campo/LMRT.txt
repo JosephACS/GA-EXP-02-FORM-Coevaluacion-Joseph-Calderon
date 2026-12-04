@@ -1,0 +1,36 @@
+LMRT | Sesión del 26/11/2026
+Apuntes del evaluador transcritos de su avance de coevaluación.
+
+tiene un ejercicio sobre su pfc donde consiste en una consulta al docente su sistema gestiona solicitudes de refuerzo entre estudiantes y docentes y la propuesta futura es separar la consulta luego hablo sobre el fallo hipottetico  y lección para el proyeto
+
+Toaquiza dijo sobre RPC donde explica contrato compartido y serialización
+
+también al gRPC donde sa un cntrato y dos extremos, el cual el servicio se define una sola vez en un archivo .py
+
+Reinoso hablo sobre invocar un objeto de otra JVM (Java RMI)
+
+donde el cliente llama a un método como si fuera loca pero es remoto y para continuar hizo un ejemplo de conversor Celsiusa Fahrenheit donde tiene el conversorremoto que usa extends Remote luego va al servidor donde tiene implements es decir implementado el conversorRemoto donde se ejeucra el JVM del servidor y también tiene un cliente.java donde el hará usode ese servicio de conversor
+
+Mera dijo sobre gRPC un contraro y dos extremos lo mismo que la compañera belinda pero para su proyecto,
+
+hizo un ejemplo sobre una conslta de turno por placa donde un vehiculo consulta con s placa si tiene un turno y como máximo de deadline es de 3 segundo el servicio que mostro fue turnos.proto donde tiene un serice turnosservice  que usa consultaturno y autorizacióninspeccion inicio el ServidorTurnos y esta escuchando en el puerto 50051
+
+ahora inicio ClienteTurno y hizo la consulta donde el resultado fue que esta confirmado el turno y con otra consulta de otra placa sale estado pendiente_pago
+
+alfinal apago el servidor y inicio clienteturnos donde al hacerl a consulta el servicio al estar apagado dice que no esta disponible
+
+y quiere llevar la idea aRTV que es su proyecto, donde la propuesta es llevar la autorización de inicio a gRPC unario: contrato .prto tipado
+
+enseño las decisiones al distribuir en su proyecto lo supuesto comunciacion transparencias CAP y PACELC
+
+Luego dio la propuesta sobre su proyecto SSDC sistema de selección de docente, donde tene una arquitetcutra propuest, es conectar el backend de forma remota lookup y hacer verificación remotas.
+
+tambien muestra las decsiones al distribuir el SSDC supuesto comunicación, transparencias, CAP y PACELC,
+
+también muestra fallo hipotetico  lección para el SSDC donde el escenario es el servicio remoto se reinicia entre generar y validar el código y su causa raíz es que el código solo vive en memoria, y su respuesta es pedir código nuevo mediante nuevo lookup
+
+y la lección de esto es unir los dos mapas en uno con expiración, sin RMI. prueba pendiente que quedo es esperar mas de 1 minutos y validarlo
+
+su conclusión es univer y comparar que es mejor el RMI o REDIS
+
+Su exposición individual no se escucha hablo muy bajo y muy rápido no explica bien lo que quiere decir.

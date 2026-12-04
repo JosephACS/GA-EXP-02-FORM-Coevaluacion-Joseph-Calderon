@@ -1,0 +1,16 @@
+GGHL | Sesión del 26/11/2026
+Apuntes del evaluador transcritos de su avance de coevaluación.
+
+para la practica uso el entorno de visual studio, enseño como instalar py y sparks , como se crea una instancia de spark yal final comoo mide le tiempo de procesamiento y mostro los resultados.
+
+Giraldo dijo que la Arquitectura de trabajo es mediante un driver que cordina
+
+Lombeida dijo sobre tolerancia a fallso y tipos de fallos donde un nodo se esta comunicando en un esquema de nodos y falla debe haber un plan B,Tambine hablo sobre los tipos de fallos, nodos, comunicación, procesos etc.
+
+también sobre la detecccion heartbeats, timeouts, watchdogs y recuperación como replicación reasignación checkpoint y reinició dio un ejemplo practico donde explica que un flujo como la comunicación paralela puede generar una tolerancia a fallos.
+
+py -3.15 prueba_spark.py fue el comando que utilizo para ejecutar la pratica, luego abrió Nixon:4040/Jobs/ que es una interfz que da spark por defecto. Donde se podrá ver la linea de eventos y ver procesos generados de manera simultanea.
+
+Roger dijo sobre un ejemplo practico de la organización el esquema CAP basado en su PFC para demostrar hizo una simulación dentro de Python donde dos servicios hacen una reserva general también hablo sobre el modelo PACELC
+
+en PostgreSQL existen dos enfoques solo primario y primario mas réplica.

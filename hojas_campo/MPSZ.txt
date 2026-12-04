@@ -1,0 +1,11 @@
+MQTT:
+Tema mensajeria publish/ Subscribe
+Zambrano habla sobre un evento y varios receptor,es donde el publicador publica el evento y e intermediario bróker o que hace es repartir a los suscriptores
+y mostro su practica
+Manotoa explica sobre el bróker y su practica
+Piguave Explica sobreapi de mensajeria para java donde el prveedor implementa las interfaces y administra la entrega donde el productor java publica el proveedor jms le llega el topico y se lo mada a uditoria e indicaodores
+y enseña su practica
+
+John: PRESENTA AMQP y rabbit MQ: Exchange, binding y cola
+donde su propuseta es que no solo sep ublique ese mensaje si no que avisa algo que ocurra "palabras de el" y usara rabbit MQ el bróker e intermediario donde publica el Exchange el topico y reparte ese mensaje.tambien hace una comparación de MQTT contra el JMS y AMQP cual encaja para su sistema o PFC
+y da la reomendacion de usar AMQP con rabbitMQ para el sistema de selección docente que es su proyecto

@@ -1,16 +1,20 @@
-\documentclass[11pt,a4paper]{article}
+\documentclass[10pt,a4paper]{article}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-\usepackage[spanish]{babel}
-\usepackage[a4paper,margin=2.4cm]{geometry}
+\usepackage{lmodern}
+\usepackage{babel}
+\babelprovide[main,import]{spanish}
+\usepackage[a4paper,margin=1.85cm]{geometry}
 \usepackage{amsmath}
 \usepackage[hidelinks]{hyperref}
 
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{5pt}
-\newcommand{\dimension}[4]{\subsection*{#1. #2 (#3 puntos) --- Nivel: #4}}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{1.2em}
+\newcommand{\dimension}[4]{\par\smallskip\noindent\textbf{#1. #2 (#3 puntos) · Nivel: #4}\par\nopagebreak[4]}
 \newcommand{\apunte}[1]{«#1»\par}
 \newcommand{\pendiente}[1]{\textit{[Pendiente: #1]}\par}
+\newcommand{\orientativo}[1]{#1 (orientativo)}
 
 \begin{document}
 \begin{center}
@@ -18,25 +22,33 @@
   Aplicaciones Distribuidas (ISR-701) \textbar{} GA-EXP-02-FORM\\
   SPA 2026--2027\\[5pt]
   Calderón Saltos Joseph Alexander\\
-  Equipo del evaluador: [Completar]
+  Equipo del evaluador: CCEG \quad \textbar{} \quad T6 Servicios y microservicios (SOAP y REST)\\[3pt]
+  {\small Séptimo nivel · Paralelo A · Sesiones del 26/11 y del 03/12 de 2026}
 \end{center}
 
+\textbf{Mi participación en CCEG.} Presentación sobre verificación externa de títulos con SOAP para el SSDC. Las diapositivas 10--12 de la exposición grupal contienen la propuesta, un ejemplo de solicitud y respuesta XML, y el manejo de demora, caída de conexión y \textit{SOAP Fault}. La demostración preparada usa un proveedor local con datos ficticios.
+
+\textit{Avance de coevaluación.} Los niveles marcados como orientativos se estimaron a partir de los apuntes y necesitan validación del evaluador. Las referencias a las diapositivas identifican material consultado después de clase.
+
 \section{Equipo GGHL --- T7 Computación paralela con Apache Spark}
+\textbf{Integrantes:} Diego José Giraldo Cagua, Roger Steven García Sangoquiza, Humberto Aldair Herrera Barco y Bryan Humberto Lombeida Escaleras.\\
+
 \textbf{Fecha:} 26/11/2026 \quad \textbf{Inicio:} [hh:mm] \quad \textbf{Fin:} [hh:mm]\\
 \textbf{Tiempo asignado:} [min] \quad \textbf{Duración observada:} [min]
 
-\dimension{D1}{Cumplimiento de la guía}{10}{[0--4]}
+\dimension{D1}{Cumplimiento de la guía}{10}{\orientativo{2}}
 \apunte{para la practica uso el entorno de visual studio, enseño como instalar py y sparks , como se crea una instancia de spark yal final comoo mide le tiempo de procesamiento y mostro los resultados.}
 \pendiente{Completa la evidencia de comparación y recomendación a partir de tu hoja.}
 
-\dimension{D2}{Fundamentación conceptual}{20}{[0--4]}
+\dimension{D2}{Fundamentación conceptual}{20}{\orientativo{3}}
 \apunte{Giraldo dijo que la Arquitectura de trabajo es mediante un driver que cordina}
 \apunte{Lombeida dijo sobre tolerancia a fallso y tipos de fallos donde un nodo se esta comunicando en un esquema de nodos y falla debe haber un plan B,Tambine hablo sobre los tipos de fallos, nodos, comunicación, procesos etc.}
 \apunte{también sobre la detecccion heartbeats, timeouts, watchdogs y recuperación como replicación reasignación checkpoint y reinició dio un ejemplo practico donde explica que un flujo como la comunicación paralela puede generar una tolerancia a fallos.}
 
-\dimension{D3}{Desarrollo técnico}{15}{[0--4]}
+\dimension{D3}{Desarrollo técnico}{15}{\orientativo{2}}
 \apunte{py -3.15 prueba\_spark.py fue el comando que utilizo para ejecutar la pratica, luego abrió Nixon:4040/Jobs/ que es una interfz que da spark por defecto. Donde se podrá ver la linea de eventos y ver procesos generados de manera simultanea.}
-\pendiente{Agrega el resultado medido y el caso de fallo si quedaron anotados.}
+\textit{Dato consultado en la diapositiva 3 después de la sesión:} con dos particiones se informa un promedio de 1,8195 s y con cuatro particiones, 3,4206 s. La diapositiva indica dos mediciones por configuración.
+\pendiente{Confirma en tu hoja el resultado que viste en clase y si se mostró un caso de fallo.}
 
 \dimension{D4}{Análisis y recomendación}{20}{[0--4]}
 \apunte{Roger dijo sobre un ejemplo practico de la organización el esquema CAP basado en su PFC para demostrar hizo una simulación dentro de Python donde dos servicios hacen una reserva general también hablo sobre el modelo PACELC}
@@ -47,7 +59,8 @@
 \pendiente{Revisa tiempo, participación, legibilidad y pregunta con su respuesta.}
 
 \dimension{D6}{Fuentes}{10}{[0--4]}
-\pendiente{Anota las fuentes o créditos que observaste en las diapositivas.}
+\textit{Material consultado después de clase.} La diapositiva 3 identifica el registro de la práctica como origen de las cifras. El PDF incluye referencias numeradas en las páginas 15--21.
+\pendiente{Anota las citas que viste en la sesión y asigna el nivel.}
 
 \subsection*{Nota sugerida}
 \[
@@ -59,15 +72,19 @@
 
 \textbf{Mejora:} [Escribe un cambio específico que el equipo pueda aplicar.]
 
-\textbf{Hoja de campo:} \path{hojas_campo/GGHL.jpg}
+\textbf{Hoja de campo:} \path{hojas_campo/GGHL.txt}
 
 \clearpage
 
-\section{Equipo LMRT --- RPC, gRPC y Java RMI [confirmar tema oficial]}
+\section{Equipo LMRT --- T1 RPC, T2 gRPC y T3 Java RMI}
+\textbf{Integrantes:} Byron Daniel Loor Mendoza, Allison Michelle Mera Jumbo, Eduardo David Reinoso Vélez y Belinda Betzabeth Toaquiza Zambrano.\\
+
 \textbf{Fecha:} 26/11/2026 \quad \textbf{Inicio:} [hh:mm] \quad \textbf{Fin:} [hh:mm]\\
 \textbf{Tiempo asignado:} [min] \quad \textbf{Duración observada:} [min]
 
-\dimension{D1}{Cumplimiento de la guía}{10}{[0--4]}
+\textit{Continuación registrada el 03/12/2026.} Revisa tu hoja de esa sesión para incorporar lo que observaste de Byron Loor.
+
+\dimension{D1}{Cumplimiento de la guía}{10}{\orientativo{3}}
 \apunte{tiene un ejercicio sobre su pfc donde consiste en una consulta al docente su sistema gestiona solicitudes de refuerzo entre estudiantes y docentes y la propuesta futura es separar la consulta luego hablo sobre el fallo hipottetico  y lección para el proyeto}
 \pendiente{Completa la evidencia de comparación y recomendación a partir de tu hoja.}
 
@@ -78,14 +95,14 @@
 \apunte{donde el cliente llama a un método como si fuera loca pero es remoto y para continuar hizo un ejemplo de conversor Celsiusa Fahrenheit donde tiene el conversorremoto que usa extends Remote luego va al servidor donde tiene implements es decir implementado el conversorRemoto donde se ejeucra el JVM del servidor y también tiene un cliente.java donde el hará usode ese servicio de conversor}
 \pendiente{Verifica en tu hoja la extensión que mencionó Toaquiza y distingue lo que se dijo de lo que mostró Mera.}
 
-\dimension{D3}{Desarrollo técnico}{15}{[0--4]}
+\dimension{D3}{Desarrollo técnico}{15}{\orientativo{2}}
 \apunte{Mera dijo sobre gRPC un contraro y dos extremos lo mismo que la compañera belinda pero para su proyecto,}
 \apunte{hizo un ejemplo sobre una conslta de turno por placa donde un vehiculo consulta con s placa si tiene un turno y como máximo de deadline es de 3 segundo el servicio que mostro fue turnos.proto donde tiene un serice turnosservice  que usa consultaturno y autorizacióninspeccion inicio el ServidorTurnos y esta escuchando en el puerto 50051}
 \apunte{ahora inicio ClienteTurno y hizo la consulta donde el resultado fue que esta confirmado el turno y con otra consulta de otra placa sale estado pendiente\_pago}
 \apunte{alfinal apago el servidor y inicio clienteturnos donde al hacerl a consulta el servicio al estar apagado dice que no esta disponible}
 \pendiente{Agrega los criterios de comparación que alcanzaste a observar.}
 
-\dimension{D4}{Análisis y recomendación}{20}{[0--4]}
+\dimension{D4}{Análisis y recomendación}{20}{\orientativo{3}}
 \apunte{y quiere llevar la idea aRTV que es su proyecto, donde la propuesta es llevar la autorización de inicio a gRPC unario: contrato .prto tipado}
 \apunte{enseño las decisiones al distribuir en su proyecto lo supuesto comunciacion transparencias CAP y PACELC}
 \apunte{Luego dio la propuesta sobre su proyecto SSDC sistema de selección de docente, donde tene una arquitetcutra propuest, es conectar el backend de forma remota lookup y hacer verificación remotas.}
@@ -100,7 +117,8 @@
 \pendiente{Esta nota corresponde a Toaquiza. Completa tiempo, participación, legibilidad y pregunta con su respuesta según lo observado.}
 
 \dimension{D6}{Fuentes}{10}{[0--4]}
-\pendiente{Anota las fuentes o créditos que observaste en las diapositivas.}
+\textit{Material consultado después de clase.} La diapositiva 7 identifica el archivo \texttt{.proto} como contrato de gRPC y las páginas 23--27 contienen las referencias numeradas.
+\pendiente{Anota las citas que viste en la sesión y asigna el nivel.}
 
 \subsection*{Nota sugerida}
 \[
@@ -112,12 +130,11 @@
 
 \textbf{Mejora:} [Escribe un cambio específico que el equipo pueda aplicar.]
 
-\textbf{Hoja de campo:} \path{hojas_campo/LMRT.jpg}
+\textbf{Hoja de campo:} \path{hojas_campo/LMRT.txt}
 
 \input{sesiones/proxima_sesion.tex}
 
 \section*{Declaración de uso de inteligencia artificial}
-[Completa según el encuadre de la asignatura. Los pasajes entre comillas conservan tus apuntes.]
+Se usó asistencia para organizar el archivo \LaTeX{}, verificar la identificación de los equipos, preparar niveles orientativos y compilar este avance. Los fragmentos entre comillas corresponden a los apuntes suministrados por el evaluador. La validación de niveles y la retroalimentación corresponden al evaluador.
 
 \end{document}
-

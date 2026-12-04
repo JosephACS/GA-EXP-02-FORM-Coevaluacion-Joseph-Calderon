@@ -1,32 +1,26 @@
 # GA-EXP-02-FORM · Coevaluación de exposiciones
 
-Aplicaciones Distribuidas (ISR-701) · SPA 2026–2027
+Aplicaciones Distribuidas (ISR-701) · Calderón Saltos Joseph Alexander · CCEG.
 
-Estudiante: Calderón Saltos Joseph Alexander
+El archivo principal reúne GGHL, LMRT, EJPZ y MPSZ de las sesiones del 26 de noviembre y 3 de diciembre de 2026. Las comillas conservan los apuntes del evaluador. Las referencias a diapositivas corresponden a material revisado después de clase.
 
 ## Compilación
 
-Clona el repositorio y abre una terminal en la carpeta raíz. Con pdfLaTeX y los paquetes del documento instalados, ejecuta lo siguiente.
+Con pdfLaTeX y los paquetes inputenc, fontenc, lmodern, babel, geometry, amsmath e hyperref instalados, ejecuta desde la raíz:
 
-```sh
+~~~sh
 pdflatex -halt-on-error Plantilla_Coevaluacion_EXP.tex
 pdflatex -halt-on-error Plantilla_Coevaluacion_EXP.tex
-```
+~~~
 
-El resultado es `Plantilla_Coevaluacion_EXP.pdf`. También puedes subir el `.tex` a Overleaf, seleccionarlo como documento principal, compilar con pdfLaTeX y descargar el resultado con el nombre indicado.
+La salida es Plantilla_Coevaluacion_EXP.pdf. En Overleaf, importa el ZIP, usa pdfLaTeX y selecciona Plantilla_Coevaluacion_EXP.tex como documento principal. El archivo principal carga sesiones/proxima_sesion.tex.
 
-## Hojas de campo
+## Apuntes de campo
 
-Agrega las fotos originales de tus hojas manuscritas a `hojas_campo/` con los nombres indicados en el informe.
+Los apuntes por equipo están en la carpeta hojas_campo. Los de la primera sesión se recuperaron del avance del evaluador. Los apuntes de EJPZ y MPSZ conservan la transcripción facilitada por el evaluador para la segunda sesión.
 
-## Antes de entregar
+## Estado de la coevaluación
 
-Completa los campos entre corchetes con tu hoja de campo y tu evaluación. Confirma la fecha, el tema oficial y los horarios. Compila después de guardar los cambios. El PDF de una página para el SGA se entrega por separado.
+Los niveles identificados como orientativos están sujetos a revisión del evaluador. Los campos pendientes indican horarios, criterios, nota y retroalimentación por completar.
 
-## Próxima sesión
-
-Completa las secciones de GGHL y LMRT en el archivo principal con tus hojas de campo y agrega las fotos originales hojas_campo/GGHL.jpg y hojas_campo/LMRT.jpg.
-
-En sesiones/proxima_sesion.tex, usa un bloque por cada equipo que efectivamente exponga, excepto tu equipo. Retira las líneas con los comandos \iffalse y \fi al completar tus datos y observaciones. Agrega las fotos originales con los mismos nombres que uses en el informe.
-
-Incluye sesiones/proxima_sesion.tex al copiar o subir el proyecto a Overleaf y selecciona Plantilla_Coevaluacion_EXP.tex como documento principal. Después de compilar, abre el PDF y verifica que aparezcan todas las secciones ya completadas.
+En el SGA se entrega una carátula de una sola página con la URL del repositorio. Consulta la [guía de GA-EXP-02](https://github.com/gleiston-guerrero/Asignaturas/blob/main/AplicacionesDistribuidas/2026%20SPA/Entregas/GA-EXP-01%20--SUM%20--/GA-EXP-02-%20FORM/GA-EXP-02_Coevaluacion_Exposiciones_Guia_Rubrica.tex).

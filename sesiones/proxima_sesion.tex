@@ -1,40 +1,94 @@
-% Copia el bloque desde \clearpage hasta la hoja de campo por cada equipo.
-% Quita \iffalse y \fi cuando el bloque tenga tus datos y observaciones.
-% Conserva tu hoja manuscrita original y usa su nombre real en la ruta.
-
-\iffalse
 \clearpage
-\section{Equipo [SIGLA] --- [Tema oficial]}
-\textbf{Fecha:} [dd/mm/aaaa] \quad \textbf{Inicio:} [hh:mm] \quad \textbf{Fin:} [hh:mm]\\
-\textbf{Tiempo asignado:} [min] \quad \textbf{Duraci\'on observada:} [min]
+\section{Equipo EJPZ --- T4 Sockets TCP/UDP y WebSocket}
+\textbf{Proyecto presentado:} JobFinder, Bolsa de Empleos para Graduados.\\
+\textbf{Integrantes:} Kenny Isaías España Vera, Luis Jeremy Jaramillo Acosta, Luis Alberto Paca Pilataza y Heiner Ariel Zambrano Ronquillo.\\
+\textbf{Fecha:} 03/12/2026 \quad \textbf{Inicio:} [hh:mm] \quad \textbf{Fin:} [hh:mm]\\
+\textbf{Tiempo asignado:} [min] \quad \textbf{Duración observada:} [min]
 
-\dimension{D1}{Cumplimiento de la gu\'ia}{10}{[0--4]}
-[Evidencia propia D1]
+\dimension{D1}{Cumplimiento de la guía}{10}{\orientativo{2}}
+\apunte{su sistema es de bolsas de empleo donde menciona que la empleabilidad actual es de 51,50\% información de graduados de la UTEQ}
 
-\dimension{D2}{Fundamentaci\'on conceptual}{20}{[0--4]}
-[Evidencia propia D2]
+\dimension{D2}{Fundamentación conceptual}{20}{\orientativo{3}}
+\apunte{primero lo que hace es abrir la sesión y confirma cada entrega con ACK y reenvía lo perdido: los datos llegarían completos en orden.}
+\apunte{menciona que ebsocket es un protocolo de capa de aplicación que mantiene abierta una única conexión tcp, persistente y bidireccional.}
+\apunte{(01 petición ) (02 http 101) (03 fll duplex) y (04 cierra) son los pasos que el ara en la practica.}
+\pendiente{Precisar con la hoja lo que dijo sobre UDP y las etapas del establecimiento de TCP.}
 
-\dimension{D3}{Desarrollo t\'ecnico}{15}{[0--4]}
-[Evidencia propia D3]
+\dimension{D3}{Desarrollo técnico}{15}{\orientativo{2}}
+\apunte{Jeremy Jaramillo empieza hablando sobre la arquitectura el backen spring boot, datos y externos sobre su proyecto}
+\apunte{Res síncrono usa nuclleo http o tcp evaluación síncrono y auditable por ultimo externo, también sobre ebsocket (bróker stomp, full duplex)}
+\apunte{la practica será la detención forzada del servidor websocket y reconexión automática escalonada al reiniciar}
+\pendiente{Distingue lo que anunciaron de lo que viste ejecutarse. Añade la salida de la práctica o la pantalla que observaste.}
 
-\dimension{D4}{An\'alisis y recomendaci\'on}{20}{[0--4]}
-[Evidencia propia D4]
+\dimension{D4}{Análisis y recomendación}{20}{\orientativo{3}}
+\apunte{El compañero Heiner Zambrano empieza por transparencias de distribución donde tiene propiedad garantizadas acceso unificado ubicación oculta  cocurrencia activa pero los fallos explicitos no tiene es decir cortes abruptos en red móvil tambienhabla sobre teoremas CAP y PACELC por encima}
+\pendiente{Anota la razón que el equipo dio para elegir el mecanismo y la limitación que observaste.}
 
-\dimension{D5}{Comunicaci\'on}{25}{[0--4]}
-[Evidencia propia D5]
+\dimension{D5}{Comunicación}{25}{[0--4]}
+\pendiente{Completa con lo que observaste sobre duración, claridad, participación y preguntas.}
 
 \dimension{D6}{Fuentes}{10}{[0--4]}
-[Evidencia propia D6]
+\textit{Material consultado después de clase.} La diapositiva 2 cita el informe UTEQ para el 51,50\%. Las páginas 12--13 contienen las referencias numeradas.
+\pendiente{Anota qué citas eran visibles durante la exposición y asigna el nivel.}
+
+\textit{Diapositivas consultadas después de la sesión:} 2 (dato de empleabilidad), 3--4 (TCP, UDP y ciclo WebSocket), 6 (REST y STOMP), 7--8 (transparencias y CAP/PACELC), 9--11 (tolerancia a fallos y lecciones), 12--13 (referencias).
 
 \subsection*{Nota sugerida}
 \[
   \frac{10D_1+20D_2+15D_3+20D_4+25D_5+10D_6}{4}\times 0{,}1
 \]
-\textbf{Sustituci\'on y resultado:} [Cuenta con los seis niveles y resultado sobre 10.]
+\textbf{Sustitución y resultado:} [Completar con los seis niveles y la nota sobre 10.]
 
-\textbf{Fortaleza:} [Tu observaci\'on.]
+\textbf{Fortaleza:} [Escribe una fortaleza concreta que observaste.]
 
-\textbf{Mejora:} [Tu propuesta.]
+\textbf{Mejora:} [Escribe un cambio específico que el equipo pueda aplicar.]
 
-\textbf{Hoja de campo:} \path{hojas_campo/SIGLA.jpg}
-\fi
+\textbf{Hoja de campo:} \path{hojas_campo/EJPZ.txt}
+
+\clearpage
+\section{Equipo MPSZ --- T5 Mensajería publicador/suscriptor}
+\textbf{Tema presentado:} MQTT, JMS y AMQP con RabbitMQ.\\
+\textbf{Integrantes:} Carlos Alexander Manotoa Álava, Nixon Antonio Piguave Montaño, John Jairo Silva Triviño y Luis Mario Zambrano Párraga.\\
+\textbf{Fecha:} 03/12/2026 \quad \textbf{Inicio:} [hh:mm] \quad \textbf{Fin:} [hh:mm]\\
+\textbf{Tiempo asignado:} [min] \quad \textbf{Duración observada:} [min]
+
+\dimension{D1}{Cumplimiento de la guía}{10}{\orientativo{3}}
+\apunte{Tema mensajeria publish/ Subscribe}
+\apunte{Manotoa explica sobre el bróker y su practica}
+\apunte{John: PRESENTA AMQP y rabbit MQ: Exchange, binding y cola}
+
+\dimension{D2}{Fundamentación conceptual}{20}{\orientativo{3}}
+\apunte{Zambrano habla sobre un evento y varios receptor,es donde el publicador publica el evento y e intermediario bróker o que hace es repartir a los suscriptores}
+\apunte{Piguave Explica sobreapi de mensajeria para java donde el prveedor implementa las interfaces y administra la entrega donde el productor java publica el proveedor jms le llega el topico y se lo mada a uditoria e indicaodores}
+
+\dimension{D3}{Desarrollo técnico}{15}{\orientativo{2}}
+\apunte{y mostro su practica}
+\apunte{y enseña su practica}
+\pendiente{Las notas mencionan prácticas de Zambrano, Manotoa y Piguave. Usa tu hoja para identificar un mensaje, una salida o un caso de fallo que efectivamente viste.}
+
+\dimension{D4}{Análisis y recomendación}{20}{\orientativo{3}}
+\apunte{tambien hace una comparación de MQTT contra el JMS y AMQP cual encaja para su sistema o PFC}
+\apunte{y da la reomendacion de usar AMQP con rabbitMQ para el sistema de selección docente que es su proyecto}
+\apunte{usara rabbit MQ el bróker e intermediario donde publica el Exchange el topico y reparte ese mensaje.}
+\pendiente{Completa con el criterio que John usó para comparar y la razón de su recomendación, si la anotaste.}
+
+\dimension{D5}{Comunicación}{25}{[0--4]}
+\pendiente{Completa con lo que observaste sobre duración, claridad, participación y preguntas.}
+
+\dimension{D6}{Fuentes}{10}{[0--4]}
+\textit{Material consultado después de clase.} La diapositiva 13 presenta la comparación MQTT, JMS y AMQP. Las páginas 16--19 contienen las referencias numeradas, entre ellas la documentación de Eclipse Mosquitto.
+\pendiente{Anota qué citas eran visibles durante la exposición y asigna el nivel.}
+
+\textit{Material consultado después de la sesión:} \href{https://github.com/Yukisan-uwo/GA-SUM-01-EXP-1-Exposicion-1er-Corte-Analisis-de-un-Sistema-Distribuido-Real-Grupo-MPSZ}{repositorio del equipo MPSZ, con diapositivas y reparto por integrante}.
+
+\subsection*{Nota sugerida}
+\[
+  \frac{10D_1+20D_2+15D_3+20D_4+25D_5+10D_6}{4}\times 0{,}1
+\]
+\textbf{Sustitución y resultado:} [Completar con los seis niveles y la nota sobre 10.]
+
+\textbf{Fortaleza:} [Escribe una fortaleza concreta que observaste.]
+
+\textbf{Mejora:} [Escribe un cambio específico que el equipo pueda aplicar.]
+
+\textbf{Hoja de campo:} \path{hojas_campo/MPSZ.txt}

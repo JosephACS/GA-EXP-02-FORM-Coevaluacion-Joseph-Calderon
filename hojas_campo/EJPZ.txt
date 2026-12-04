@@ -1,0 +1,11 @@
+EJPZ:
+Websockets
+España presentación del sistema
+su sistema es de bolsas de empleo donde menciona que la empleabilidad actual es de 51,50% información de graduados de la UTEQ
+protocolos de TCP frente A UDP mencona Kenny que los dos llevan datos entre aplicación per ambos lo hacen de forma muy distinta el tcp signfia protocolo de transmicion, primero lo que hace es abrir la sesión y confirma cada entrega con ACK y reenvía lo perdido: los datos llegarían completos en orden.menciona que el CK seria ua confimracion donde pueda enviar datos el cliente. el udp lo que hace es enviart datos porque sin conexión se va a perder el datagrama y si se pierde ya no se reupera esto es mas usado en streaming, videojuegos etc.
+también explico csoe el ciclo websocket, menciona que ebsocket es un protocolo de capa de aplicación que mantiene abierta una única conexión tcp, persistente y bidireccional.
+(01 petición ) (02 http 101) (03 fll duplex) y (04 cierra) son los pasos que el ara en la practica.
+Jeremy Jaramillo empieza hablando sobre la arquitectura el backen spring boot, datos y externos sobre su proyecto, también habka sibre nidekis de cinybucacuib y oractuca, donde Res síncrono usa nuclleo http o tcp evaluación síncrono y auditable por ultimo externo, también sobre ebsocket (bróker stomp, full duplex)
+y entro a su practica.
+El compañero Heiner Zambrano empieza por transparencias de distribución donde tiene propiedad garantizadas acceso unificado ubicación oculta  cocurrencia activa pero los fallos explicitos no tiene es decir cortes abruptos en red móvil tambienhabla sobre teoremas CAP y PACELC por encima
+ahora el compañero paca habla sobre la tolerancia a  fallos y la practica será la detención forzada del servidor websocket y reconexión automática escalonada al reiniciar y al final habla sobreleccionespara su proyecto fin de cursos y ls conclusiones
